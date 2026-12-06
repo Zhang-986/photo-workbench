@@ -1,0 +1,8 @@
+/target/
+/.local/
+/.env
+/.env.*
+!/.env.example
+/photos/
+/output/
+*.log
